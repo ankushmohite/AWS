@@ -7,7 +7,7 @@ We create a Web ACL, rules and IP sets. In IP sets, we specify CIDR blocks to al
 We check LoadBalancer logs that store in S3 bucket. It provide detail info about which CIDER range we need to block.
 
 1. DDoS Attack?
-A DDoS attack happens when an attacker sends too many requests to a website from multiple system at the same time. so that causes server becomes overloaded, and genuine users cannot access the website.
+A DDoS (Distributed Denial of Service) attack happens when an attacker sends a huge number of requests to a website or server from multiple systems at the same time. That causes overloads the server, and users cannot access the website.
 
 2. SQL Injection Attack?
 SQL Injection happens when an attacker enters harmful SQL code into a website's input fields to access database information.
