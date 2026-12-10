@@ -83,7 +83,7 @@ Final Result
 - Zero downtime achieved
 
 First, I update the Launch Template with the latest AMI.
-Then, I update the Auto Scaling Group to use the new Launch Template version. Then click on Instance Refresh.
-Once the new instances pass health checks and become healthy in the ALB Target Group, AWS gradually terminates the old instances.
+Then, I update the Auto Scaling Group and use new Launch Template version. Then click on Instance Refresh.
+Once the new instances pass health checks and ALB Target Group become healthy, then AWS gradually terminates the old instances.
 
 This way, application traffic continues without interruption.
