@@ -21,10 +21,9 @@ It still collecting the data.
 
 ## Amazon CloudWatch Events:
 
-Amazon CloudWatch Events is a service in AWS that automatically detects when something happens in your AWS environment and triggers an action.
+CloudWatch Events is a service that automatically detects events in AWS and triggers actions based on them.
 
-When an EC2 instance starts and stops, CloudWatch Events detects it.
-Based on that event, then trigger an action after that sending a notification through SNS.
+When an EC2 instance starts or stops, it detects the event and sends a notification through SNS.
 
 
 
