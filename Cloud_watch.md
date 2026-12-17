@@ -26,7 +26,7 @@ CloudWatch Events is a service that automatically detects events in AWS and trig
 When an EC2 instance starts or stops, it detects the event and sends a notification through SNS.
 
 ## CloudWatch.
-First, we create an SNS topic and subscribe our email. Then we create a CloudWatch Alarm, In which we can define the metric, EC2 Instance ID and threshold value, such as CPU utilization above 80%. If the load goes above threshold value, then alarm will trigger. which means its goes to InAlarm State, and target will trigger and then send notification through SNS.
+First, we create an SNS topic and subscribe our email. Then we create a CloudWatch Alarm, In which we can define the metric, EC2 Instance ID and threshold value, such as CPU utilization above 80%. If the load goes above threshold value, then alarm will trigger. which means it goes to InAlarm State, and target will trigger and then send notification through SNS.
 
 ## CloudWatch Event.
 
