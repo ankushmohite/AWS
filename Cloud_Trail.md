@@ -10,13 +10,11 @@ Example: Creating or deleting an EC2 instance.
 
 
 3. Data Events
-Used to track activities happening inside AWS resources.
-Example: Uploading or downloading files from an S3 bucket.
+Used to track activities like Uploading or downloading files from an S3 bucket.
 
 
 3. Insight Events
-Used to identify unusual activities in your AWS account.
-Example: Suddenly, someone creates many EC2 instances.
+Used to identify unusual activities like Suddenly, someone creates many EC2 instances.
 
 
 
