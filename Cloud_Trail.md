@@ -1,6 +1,6 @@
 ## AWS CloudTrail.
 
-AWS CloudTrail keeps a record of all activities happening in your AWS account. To keeps a record of who performed which action, at what time, and from which location in your AWS account.
+CloudTrail keeps a record of all activities happening in your AWS account. To keeps a record of who performed which action, at what time, and from which location in your AWS account.
 
 
 
